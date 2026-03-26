@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Arduino</title>
+</head>
+<body>
+
+<head>
+    <nav>
+        <a href="./index.html">Temperatura</a>
+    </nav>
+</head>
+
+
+    <h1>Arduino, oque é?</h1>
+    <p>O Arduino é uma plataforma de prototipagem eletrônica de código aberto (open-source) baseada em hardware e software fáceis de usar. Ele consiste em uma placa controladora (hardware) e um ambiente de desenvolvimento (IDE) para programá-la, sendo ideal para criar objetos interativos, robôs, automação residencial e projetos de IoT (internet das coisas).</p>
+    <img src="./img/arduino.png" alt="">
+    <br>
+
+    <h1>Entradas analogicas e digitais no arduino:</h1>
+    <p>As entradas digitais só podem assumir dois estados, HIGH e LOW, ou seja, 0 V ou 5 V. Dessa forma só é possível ler apenas dois estados. Por exemplo, verificar se uma porta está aberta ou fechada, identificar se um botão está pressionado ou solto, etc. Com as entradas digitais você aplica em  lógica discreta para controle de seus projetos, porém em muitas situações a variação das  grandezas envolvidas acontece de forma analógica.</p>
+
+    <h1>Saída analógica (PWM) arduíno:</h1>
+    <p>É uma técnica que simula uma tensão analógica variável (entre 0V e 5V) usando pinos digitais. Isso é feito alternando rapidamente entre ligado (5V) e desligado (0V), variando o tempo que o sinal permanece em 5V (ciclo de trabalho).</p>
+
+    <hr>
+    <br><br>
+
+    <h1>CLP, oque é?</h1>
+    <p>É um controlador compacto e modular para automação industrial. Ele opera com alimentação 24V DC, possui 14 entradas digitais DC e 10 saídas digitais a transistor (DC), ideal para aplicações que exigem alta velocidade e controle preciso.</p>
+
+    <h1>Entrada analógica e o que é entrada digital no CLP:</h1>
+    <p>a entrada digital funciona como um interruptor, detectando apenas dois estados (ligado ou desligado, como um botão ou sensor de presença), enquanto a entrada analógica funciona como um medidor, interpretando uma faixa contínua de valores elétricos (como 0-10V ou 4-20mA) para monitorar grandezas variáveis, como temperatura, pressão ou nível.</p>
+
+    <h1>Saida anoliga e digital no CLP:</h1>
+    <p>A saída analógica no CLP é o inverso da entrada: em vez de ler uma informação do ambiente, o controlador envia um sinal elétrico variável para atuar sobre um equipamento. Enquanto uma saída digital apenas liga ou desliga algo (0 ou 1), a saída analógica permite que o CLP controle "o quanto" um dispositivo deve atuar</p>
+
+    <hr>
+    <br><br>
+
+    <h1>Ponte de Wheatstone:</h1>  
+    <p>A Ponte de Wheatstone é um circuito elétrico de precisão, em formato de losango, usado para medir resistências elétricas desconhecidas<p>
+    <img src="./img/wheastone.png" alt="">
+
+    <h1>Multimetro:</h1>
+    <p>é um instrumento essencial para eletricistas e técnicos, utilizado para medir várias grandezas elétricas — como tensão (volts), corrente (amperes) e resistência (ohms) — em um único aparelho compacto.</p>
+    <img src="./img/multimetro.png" alt="">
+
+    <h1>Dimerização</h1>
+    <p>ajuste da intensidade de luz de lâmpadas (LED ou outras) usando um aparelho chamado dimmer, permitindo criar cenários aconchegantes e economizar energia.</p>
+
+    <h1>Exemplo de dimerização com o LED </h1>
+    <iframe 
+    width="360" 
+    height="360" 
+    src="https://www.youtube.com/embed/-X4HxwX9tus" 
+    title="YouTube video player" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    allowfullscreen>
+  </iframe>
+
+
+
+    <h1>exemplo de dimerização com o LED a partir de comandos enviados por botão
+        do tipo “push button”</h1>
+<iframe 
+  width="360" 
+  height="360" 
+  src="https://www.youtube.com/embed/P7yjcnOYkOw" 
+  title="YouTube video player" 
+  frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+  allowfullscreen>
+</iframe>
+
+<hr>
+<br><br>
+
+<h1>Sensores:</h1>
+<br>
+<h1>sensor ultrassônico</h1>
+<img src="./img/utrasonico.png" alt="">
+<p>É um dispositivo eletrônico utilizado para medir distâncias e detectar objetos sem contato físico (entre 2 cm a 4 m).</p>
+<br>
+<h1>Sensor de cor</h1>
+<img src="./img/SensorDeLuz.png" alt="">
+<p> Ele identifica cores detectando a intensidade da luz refletida por um objeto, utilizando filtros RGB (Vermelho, Verde, Azul). </p>
+<br>
+<h1>Sensor de vibração</h1>
+<img src="./img/SensorDeVibraçaoes.png" alt="">
+<p>É um dispositivo que mede movimentos oscilatórios, choques ou aceleração em máquinas e estruturas, convertendo essas forças mecânicas em sinais elétricos (tensão ou corrente)</p>
+<br>
+<h1>Sensor LDR</h1>
+<img src="./img/LDR.png" alt="">
+<p> É um componente eletrônico passivo cuja resistência elétrica varia de acordo com a intensidade da luz incidente.</p>
+<br>
+<p>Sensores PTC e NTC são termistores que alteram sua resistência com a temperatura</p>
+<br>
+<h1>Atuador Relé</h1> 
+<img src="./img/relé.png" alt="">
+<p>Um atuador relé é um interruptor eletromecânico que utiliza um sinal elétrico de baixa potência (bobina) para abrir ou fechar um circuito de alta potência.</p>
+<br>
+<hr>
+<br>
+<h1>Ligação fisica</h1>
+<img src="./img/fisica.png" alt="">
+<h1>Ligação no tinker   cad</h1>
+<img src="./img/tinker.png" alt="">
+</body>
+</html>
